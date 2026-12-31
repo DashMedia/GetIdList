@@ -1,0 +1,13 @@
+{
+    "published": {
+        "signature": "getidlist-1.2.2-pl",
+        "id": "99066851-53ad-40ac-9a1b-3ea75306825a",
+        "sha256": "07070dc757fa3cbce6d06f2950375af2a67acb64f44b676dcb79097b68c9c127",
+        "name": "GetIdList"
+    },
+    "needs": [],
+    "defaults": {
+        "getids.depth": "10",
+        "getids.subsample_size": "10"
+    }
+}

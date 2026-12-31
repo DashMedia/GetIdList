@@ -1,5 +1,14 @@
 Changelog for GetIds snippet.
 
+GetIdList 1.2.3-pl
+---------------
+
+- No warnings on PHP 8 when ids or invert is left out, and no deprecation notice on PHP 8.5. The lists it returns have not changed
+- A first entry it can't use, such as +0, is skipped. It stopped the page on PHP 8 and emptied the whole list on PHP 7
+- A blank getids.depth or getids.subsample_size setting counts as 0 on PHP 8, as it does on PHP 7. It could stop the page
+- Readme: corrected which IDs a subsample picks
+- Tested on MODX 2.8.10 and MODX 3, with PHP 7.4 to 8.5
+
 GetIdsList 1.2.2-pl
 ---------------
 

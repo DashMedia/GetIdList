@@ -4,18 +4,20 @@
  * @description A general purpose snippet to get a list of resource ids for MODX Revolution. A fork of GetIds. GetIdList is a drop-in replacement for GetIds.
  * @author Coroicor, jcdm, jonathanhaslett
  * @license https://opensource.org/licenses/GPL-2.0 GNU Public License
- * @version 1.2.2-pl - May 3, 2018
  *
- * Read the docs at https://github.com/DashMedia/GetIds
+ * Read the docs at https://github.com/DashMedia/GetIdList
  */
 
 /* set default properties */
+$ids = isset($ids) ? $ids : '';
+$invert = isset($invert) ? $invert : 0;
 $ids = (!empty($ids) || $ids === '0') ? explode(',', $ids) : array($modx->resource->get('id'));
-$depth = isset($depth) ? (integer) $depth : $modx->getOption('getids.depth');
-$sampleSize = (isset($sampleSize) && $sampleSize !== "") ? intval($sampleSize) : $modx->getOption('getids.subsample_size');
+$depth = isset($depth) ? (int) $depth : (int) $modx->getOption('getids.depth');
+$sampleSize = (isset($sampleSize) && $sampleSize !== "") ? intval($sampleSize) : (int) $modx->getOption('getids.subsample_size');
 
 $ids = array_map('trim',$ids);
 $resIds = array();
+$tmp = array(); // for a first entry that is not a valid one
 
 // Added by JCDM
 // Loop through looking for 's' (samples) and if they exist, insert a '-c' before it to ensure on the samples make it in
