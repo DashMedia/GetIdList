@@ -1,9 +1,9 @@
 {
-    "name": "dashmedia/GetIdList",
+    "name": "dashmedia/getidlist",
     "description": "A general purpose snippet to get a list of resource ids for MODX Revolution. A fork of GetIds. GetIdList is a drop-in replacement for GetIds.",
     "type": "modx-package",
-    "keywords": ["modx","repoman"],
-    "homepage": "https://github.com/DashMedia/GetIds",
+    "keywords": ["modx","resources"],
+    "homepage": "https://github.com/DashMedia/GetIdList",
     "license": "GPL-2.0+",
     "authors": [
         {
@@ -21,22 +21,10 @@
     ],
     "support": {
       "email": "modx@dashmedia.com.au",
-      "issues": "https://github.com/DashMedia/GetIds/issues",
-      "source": "https://github.com/DashMedia/GetIds.git"
+      "issues": "https://github.com/DashMedia/GetIdList/issues",
+      "source": "https://github.com/DashMedia/GetIdList.git"
     },
     "require": {
-        "php": ">=5.3"
-    },
-    "autoload": {
-        "classmap":["model/"]
-    },
-    "extra": {
-        "package_name": "GetIdList",
-        "namespace": "getids",
-        "version": "1.2.2",
-        "release": "pl",
-        "category":"GetIds",
-        "docs_path" : "docs/",
-        "seeds_path": ["model/seeds/"]
+        "php": ">=7.4"
     }
 }
